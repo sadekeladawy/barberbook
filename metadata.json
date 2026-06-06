@@ -1,0 +1,6 @@
+{
+  "name": "BarberBook",
+  "description": "A luxury marketplace connecting customers with premium barbers, featuring dynamic bookings, interactive dashboards, and AI hair recommendations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
